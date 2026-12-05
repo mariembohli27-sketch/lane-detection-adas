@@ -226,3 +226,9 @@ data/
 *.onnx
 *.mp4
 *.avi
+
+# Saved Kaggle pages
+notebook*.html
+notebook*_files/
+notebooks/*.html
+notebooks/*_files/
