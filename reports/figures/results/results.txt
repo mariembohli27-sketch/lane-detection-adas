@@ -1,0 +1,41 @@
+Validation images: 725 | average precision: 0.6280
+
+[threshold 0.5]
+  threshold                         0.5000
+  pixel_accuracy                    0.9838
+  baseline_accuracy_all_background  0.9780
+  iou                               0.4877
+  f1_dice                           0.6556
+  precision                         0.6142
+  recall                            0.7031
+  specificity                       0.9901
+  tolerant_2px_precision            0.9102
+  tolerant_2px_recall               0.8977
+  tolerant_2px_f1                   0.9039
+  point_precision_20px              0.9404
+  point_recall_20px                 0.8945
+  point_f1_20px                     0.9169
+  per_image_iou_mean                0.4943
+  per_image_iou_median              0.4999
+  images_iou_above_0.3              0.9683
+  images_iou_above_0.5              0.4993
+
+[best-F1 threshold 0.34]
+  threshold                         0.3400
+  pixel_accuracy                    0.9834
+  baseline_accuracy_all_background  0.9780
+  iou                               0.4885
+  f1_dice                           0.6563
+  precision                         0.6013
+  recall                            0.7224
+  specificity                       0.9892
+  tolerant_2px_precision            0.9043
+  tolerant_2px_recall               0.9042
+  tolerant_2px_f1                   0.9042
+  point_precision_20px              0.9375
+  point_recall_20px                 0.8987
+  point_f1_20px                     0.9177
+  per_image_iou_mean                0.4947
+  per_image_iou_median              0.5025
+  images_iou_above_0.3              0.9697
+  images_iou_above_0.5              0.5048

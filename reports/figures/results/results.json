@@ -1,0 +1,56 @@
+{
+  "validation_images": 725,
+  "average_precision": 0.6280158177906441,
+  "at_threshold_0.5": {
+    "threshold": 0.5,
+    "pixel_accuracy": 0.9837545776367187,
+    "baseline_accuracy_all_background": 0.978004466089709,
+    "iou": 0.48770514515922947,
+    "f1_dice": 0.655647588161067,
+    "precision": 0.61417468936215,
+    "recall": 0.7031271080780831,
+    "specificity": 0.9900659506793342,
+    "tolerant_2px_precision": 0.9101821681566999,
+    "tolerant_2px_recall": 0.8977266964377124,
+    "tolerant_2px_f1": 0.9039115262120035,
+    "point_precision_20px": 0.940447567967438,
+    "point_recall_20px": 0.8945053656248062,
+    "point_f1_20px": 0.9169013327555552,
+    "per_image_iou_mean": 0.494269914129562,
+    "per_image_iou_median": 0.4998885669712503,
+    "images_iou_above_0.3": 0.9682758620689655,
+    "images_iou_above_0.5": 0.4993103448275862,
+    "confusion_pixels": {
+      "tp": 1469658,
+      "fp": 923241,
+      "fn": 620516,
+      "tn": 92013785
+    }
+  },
+  "at_best_f1_threshold": {
+    "threshold": 0.34,
+    "pixel_accuracy": 0.9833599958748653,
+    "baseline_accuracy_all_background": 0.978004466089709,
+    "iou": 0.4884560314033212,
+    "f1_dice": 0.6563257779845916,
+    "precision": 0.6013444058165184,
+    "recall": 0.7223728742200407,
+    "specificity": 0.9892296532062475,
+    "tolerant_2px_precision": 0.904255891134831,
+    "tolerant_2px_recall": 0.9041620458392455,
+    "tolerant_2px_f1": 0.9042089655520537,
+    "point_precision_20px": 0.9375282878077904,
+    "point_recall_20px": 0.8987157684864727,
+    "point_f1_20px": 0.9177118393472474,
+    "per_image_iou_mean": 0.4947085174165825,
+    "per_image_iou_median": 0.5025059925909784,
+    "images_iou_above_0.3": 0.9696551724137931,
+    "images_iou_above_0.5": 0.5048275862068966,
+    "confusion_pixels": {
+      "tp": 1509885,
+      "fp": 1000964,
+      "fn": 580289,
+      "tn": 91936062
+    }
+  }
+}
